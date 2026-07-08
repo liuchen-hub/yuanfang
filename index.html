@@ -130,37 +130,6 @@
       pointer-events: none;
     }
 
-    .status-bar {
-      position: relative;
-      z-index: 3;
-      height: 28px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      font-weight: 700;
-      letter-spacing: .01em;
-    }
-
-    .system-icons {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      color: color-mix(in oklch, var(--surface) 86%, transparent);
-      font-size: 12px;
-    }
-
-    .battery {
-      min-width: 28px;
-      height: 16px;
-      border-radius: 5px;
-      display: grid;
-      place-items: center;
-      background: color-mix(in oklch, oklch(70% 0.2 145) 88%, black);
-      color: var(--surface);
-      font-size: 11px;
-      line-height: 1;
-    }
-
     .top-nav {
       position: absolute;
       left: 18px;
@@ -1774,15 +1743,6 @@
 
     <div class="app-scroll" data-od-id="app-scroll" style="background-color: rgb(255, 255, 255);">
       <section class="hero-zone" data-od-id="level-hero">
-        <div class="status-bar" data-od-id="status-bar">
-          <span>10:36</span>
-          <div class="system-icons" aria-label="状态栏">
-            <span>26.9KB/s</span>
-            <svg width="18" height="14" viewBox="0 0 18 14" fill="none" aria-hidden="true"><path d="M1 13h2V8H1v5Zm4 0h2V5H5v8Zm4 0h2V2H9v11Zm4 0h2V0h-2v13Z" fill="currentColor"></path></svg>
-            <svg width="18" height="14" viewBox="0 0 18 14" fill="none" aria-hidden="true"><path d="M2 5.8a10 10 0 0 1 14 0M5 8.8a5.7 5.7 0 0 1 8 0M8.2 11.5a1.8 1.8 0 0 1 1.6 0" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg>
-            <span class="battery">54</span>
-          </div>
-        </div>
 
         <div class="logo-stage" data-od-id="logo-stage">
           <div class="logo-video-wrap" data-od-id="rotating-logo-video">

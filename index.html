@@ -630,6 +630,8 @@
       border-radius: 24px 24px 0 0;
       background: var(--surface);
       animation: riseEnter .4s var(--ease-out) .34s both;
+      content-visibility: auto;
+      contain-intrinsic-size: auto 500px;
     }
 
     .section-block {
@@ -796,6 +798,8 @@
 
     .growth-boost {
       padding: 0 18px 16px;
+      content-visibility: auto;
+      contain-intrinsic-size: auto 300px;
     }
     .growth-boost-head {
       display: flex;
@@ -1102,6 +1106,7 @@
       border: 2px solid color-mix(in oklch, var(--border) 76%, var(--surface));
       border-top-color: color-mix(in oklch, var(--action) 78%, var(--surface));
       animation: spin .9s linear infinite;
+      will-change: transform;
     }
     .task-card[data-state="empty"] .task-state-icon::before,
     .task-card[data-state="error"] .task-state-icon::before {
@@ -1781,7 +1786,7 @@
 
         <div class="logo-stage" data-od-id="logo-stage">
           <div class="logo-video-wrap" data-od-id="rotating-logo-video">
-            <video id="logoVideo" src="mrbj1twl-2BA06318-841B-4095-8A10-4D568239BFF4.mov" muted="" preload="auto" playsinline="" aria-label="水晶玫瑰金 V 形立体 LOGO 旋转视频"></video>
+            <video id="logoVideo" src="mrbj1twl-2BA06318-841B-4095-8A10-4D568239BFF4.mov" muted="" preload="metadata" playsinline="" aria-label="水晶玫瑰金 V 形立体 LOGO 旋转视频"></video>
             <canvas class="logo-canvas" id="logoCanvas" width="220" height="220" aria-hidden="true"></canvas>
             <div class="logo-fallback" aria-hidden="true">V</div>
             <span class="video-state" id="videoState">动效加载中</span>
@@ -1873,28 +1878,28 @@
 
           <div class="benefit-grid" data-od-id="benefit-card-grid">
             <button class="benefit-card js-sheet" data-title="严选会员权益" data-message="每月可领取 pro 月卡，享受严选会员专属折扣。" data-od-id="benefit-yanxuan">
-              <div class="benefit-art" aria-hidden="true"><img src="mrbs9n6i-image.png" alt=""></div>
+              <div class="benefit-art" aria-hidden="true"><img src="mrbs9n6i-image.png" alt="" loading="lazy" decoding="async" width="72" height="72"></div>
               <div class="benefit-copy">
                 <h3>严选会员权益</h3>
                 <p>每月可领 pro 月卡</p>
               </div>
             </button>
             <button class="benefit-card js-sheet" data-title="万达电影权益" data-message="可领取 100 元观影福袋，适用于指定影院活动。" data-od-id="benefit-wanda-movie">
-              <div class="benefit-art" aria-hidden="true"><img src="mrbsaoqe-image.png" alt=""></div>
+              <div class="benefit-art" aria-hidden="true"><img src="mrbsaoqe-image.png" alt="" loading="lazy" decoding="async" width="72" height="72"></div>
               <div class="benefit-copy">
                 <h3>万达电影权益</h3>
                 <p>100元观影福袋</p>
               </div>
             </button>
             <button class="benefit-card js-sheet" data-title="高德打车权益" data-message="可领取出行券包，适用于高德打车指定订单。" data-od-id="benefit-gaode-taxi">
-              <div class="benefit-art" aria-hidden="true"><img src="mrbsb7hg-image.png" alt=""></div>
+              <div class="benefit-art" aria-hidden="true"><img src="mrbsb7hg-image.png" alt="" loading="lazy" decoding="async" width="72" height="72"></div>
               <div class="benefit-copy">
                 <h3>高德打车权益</h3>
                 <p>出行券包待领取</p>
               </div>
             </button>
             <button class="benefit-card js-sheet" data-title="同程旅行会员" data-message="旅行会员权益包含酒店、门票与度假产品专属活动。" data-od-id="benefit-travel">
-              <div class="benefit-art" aria-hidden="true"><img src="mrbseqif-image.png" alt=""></div>
+              <div class="benefit-art" aria-hidden="true"><img src="mrbseqif-image.png" alt="" loading="lazy" decoding="async" width="72" height="72"></div>
               <div class="benefit-copy">
                 <h3>同程旅行会员</h3>
                 <p>旅行权益待领取</p>
@@ -2086,7 +2091,7 @@
       <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" aria-describedby="sheetText">
         <div class="sheet-handle" aria-hidden="true"></div>
         <div class="sheet-badge" aria-hidden="true">
-          <img src="mrbvkl3o-ig_0c6a6eeb9c7a514a016a4dbfd0acac8191bb11d1f4af738b2a-_1_.png" alt="">
+          <img src="mrbvkl3o-ig_0c6a6eeb9c7a514a016a4dbfd0acac8191bb11d1f4af738b2a-_1_.png" alt="" loading="lazy" decoding="async" width="112" height="112">
         </div>
         <div class="sheet-title-row">
           <div class="sheet-avatar" aria-hidden="true"></div>
